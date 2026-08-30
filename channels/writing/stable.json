@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "notes": "## v1.0.0\n\nShadow Writing 首个统一发布中心版本。",
-  "pub_date": "2026-08-30T00:00:00Z",
+  "notes": "## v1.0.0\n\n- 修复组件库、全局设置与新建书籍进入编辑器时的白屏问题。\n- 修复设定集与搜索替换中的运行时异常。\n- 增加页面错误恢复提示，并消除历史记录与导出窗口的边框样式警告。",
+  "pub_date": "2026-08-30T13:28:26Z",
   "platforms": {
     "darwin-aarch64": {
       "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/writing-v1.0.0/Shadow.Writing_1.0.0_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1Flc0MrcHo0dDA2NXFDTm9ucXliZ042Q1FnamdqS3ptdFE4NzVxZUgvclhONlNHL1pURFlZOEwrM2oydlkwd09QRm1KakxNR3RVTFpkMFJGWEY1eWU2UThnZDkvY2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MDkwMDg2CWZpbGU6U2hhZG93LldyaXRpbmdfMS4wLjBfYWFyY2g2NC5hcHAudGFyLmd6Ck1kdlZwakwwYXpRYzJrWjdCODJ2d3JnM1BHWXlEZHNZM0ZZem5WeTRUemwveGNrc1hhVWhwWEZONTZSQXpxczNlNE96cERiclIybW9MZSt5Z0YxVUFBPT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1Flc0MrcHo0dDhJdDREaTZSd2I0c2VOOFNRQy9xam9lUTZ3cUpYMENhTW1jOEwrQm12N2V3UWJ4NWtwdWxXaFhlcVVuTFhsVVFFby9KQUl6NzdRWjN2VXlqelBYRXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MDk3Njc3CWZpbGU6U2hhZG93LldyaXRpbmdfMS4wLjBfYWFyY2g2NC5hcHAudGFyLmd6CllzSkI0bXo5bVNTYVBCNytJZi9BSmdjYUFmT1YvbmhXRmN1N1BLQm94OVVjU0JOM0FobDdROG9MOXFlc2x6b0xOaWtza2FSc3hsdExUMGVnL2plYkJRPT0K"
     }
   }
 }

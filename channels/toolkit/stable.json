@@ -1,11 +1,11 @@
 {
   "version": "1.0.0",
-  "notes": "## v1.0.0 (2026-05-05)\n\n### 1.0.0 初始版本",
-  "pub_date": "2026-05-06T13:17:54Z",
+  "notes": "## v1.0.0\n\n### 实用化更新\n- 首页提供 14 个本地处理工具，export 仅保留为内部库能力。\n- 移除汉信码识别、任意水印移除和精确压缩到指定 KB；这些能力无法稳定保证结果。\n- Web 端不展示仅桌面支持的 PDF 加密、深度优化和 OCR 操作。",
+  "pub_date": "2026-08-30T00:00:00Z",
   "platforms": {
     "darwin-aarch64": {
       "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/toolkit-v1.0.0/Shadow.Toolkit_1.0.0_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeWNrQkFQRTlsYlFqYUs1Z2RTRERqbVNMZHdaQTg4aVhxL0NjOU0rSmk2ZEJZZnB2QndTT3V6RVFGY0VkQm9VRExxSVplUkwyR1crYzFPdnR5eitJQ0tOSVVHN2FHa2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc4MDczMjU4CWZpbGU6U2hhZG93LlRvb2xraXRfMS4wLjBfYWFyY2g2NC5hcHAudGFyLmd6ClJ2YTdXZFV2YzhYdFJBOUI4bGZOVzlyRjg3bXdLekZWRUIrWGkzTUJqbCtTR2pkT01GZGtvMUwzcVBndlRyK1VOSE9HUmtaSG5jMkFCNERqLzdrL0J3PT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1Flc0MrcHo0dC9DTVY5T2thdm1jY2lUdk1QUWxYWXJZczRubmVSOE9FMWdDYSt0cTVuY2xtREVpcnQxMFRPUkROVnh0bzRnT2ZkeGxXNWdsN0d0VnNjd1pGK0cySEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MDg5OTEyCWZpbGU6U2hhZG93LlRvb2xraXRfMS4wLjBfYWFyY2g2NC5hcHAudGFyLmd6Cmtab3RHOHBla2RzUU0zQ0l5bC9Eb05XUUJlZWJ2ZnJuaE5nSUpmTnVyYzMzcjlPcXNZRUdiMHNGcG5aMXEwWTZNRlRpazhMaStFZElNZUg1U3lSYkNRPT0K"
     }
   }
 }

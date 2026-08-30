@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "notes": "Shadow Writing 2.0.0",
-  "pub_date": "2026-04-03T10:00:00Z",
+  "notes": "## v2.0.0 (2026-04-03)\n\n### 2.0.0 优化版本",
+  "pub_date": "2026-06-01T14:58:11Z",
   "platforms": {
     "darwin-aarch64": {
       "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/writing-v2.0.0/Shadow.Writing_2.0.0_aarch64.app.tar.gz",

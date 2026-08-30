@@ -19,11 +19,23 @@ for (const product of catalog.products) {
 
 if (remote) {
   const downloads = catalog.products.flatMap((product) => product.release?.downloads ?? []);
+  const releases = new Map();
   for (const download of downloads) {
-    const response = await fetch(download.url, { method: 'HEAD', redirect: 'follow' });
-    if (!response.ok) throw new Error(`${download.fileName}: remote asset returned ${response.status}`);
-    const size = Number(response.headers.get('content-length'));
-    if (size && size !== download.size) throw new Error(`${download.fileName}: remote size mismatch`);
+    const match = download.url.match(/^https:\/\/github\.com\/shAdow-XJY-Website\/XJY\.WEB\.Releases\/releases\/download\/([^/]+)\/([^/]+)$/);
+    if (!match) throw new Error(`${download.fileName}: invalid central release URL`);
+    const [, tag, encodedName] = match;
+    if (!releases.has(tag)) {
+      const response = await fetch(`https://api.github.com/repos/shAdow-XJY-Website/XJY.WEB.Releases/releases/tags/${encodeURIComponent(tag)}`, {
+        headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'xjy-release-validator' },
+      });
+      if (!response.ok) throw new Error(`${tag}: remote release returned ${response.status}`);
+      releases.set(tag, await response.json());
+    }
+    const asset = releases.get(tag).assets.find((item) => item.name === decodeURIComponent(encodedName));
+    if (!asset) throw new Error(`${download.fileName}: remote asset is missing`);
+    if (asset.size !== download.size || asset.content_type !== download.mime) {
+      throw new Error(`${download.fileName}: remote metadata mismatch`);
+    }
   }
 }
 

@@ -10,3 +10,7 @@ Public release catalog for ShadowPlusing products.
 Binary files belong in GitHub Release Assets, never in this repository.
 Run `npm test` before publishing and use a structured descriptor with
 `npm run publish -- path/to/descriptor.json`.
+
+## License
+
+Repository tooling is private-source software; see [LICENSE](LICENSE).

@@ -123,7 +123,32 @@
       "capabilities": [
         "desktop"
       ],
-      "release": null
+      "release": {
+        "version": "1.0.0",
+        "publishedAt": "2026-08-30T00:00:00Z",
+        "downloads": [
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "dmg",
+            "fileName": "Shadow.Writing_1.0.0_aarch64.dmg",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/writing-v1.0.0/Shadow.Writing_1.0.0_aarch64.dmg",
+            "mime": "application/x-apple-diskimage",
+            "size": 17610417,
+            "sha256": "3292499efdd24a2769e4ef5afd77869d6adbd7a5c497074dbdeaf6182989c16f"
+          },
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "updater",
+            "fileName": "Shadow.Writing_1.0.0_aarch64.app.tar.gz",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/writing-v1.0.0/Shadow.Writing_1.0.0_aarch64.app.tar.gz",
+            "mime": "application/gzip",
+            "size": 16101927,
+            "sha256": "f351b36e35850bf69d00faa57e657b72f5e023f5274ff77e19f198d7e911e501"
+          }
+        ]
+      }
     },
     {
       "id": "comic-studio",

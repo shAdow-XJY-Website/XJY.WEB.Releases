@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0",
-  "notes": "## v2.0.0 (2026-04-03)\n\n### 2.0.0 优化版本",
-  "pub_date": "2026-06-01T14:58:11Z",
+  "version": "1.0.0",
+  "notes": "## v1.0.0\n\nShadow Writing 首个统一发布中心版本。",
+  "pub_date": "2026-08-30T00:00:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/writing-v2.0.0/Shadow.Writing_2.0.0_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeWNrQkFQRTlsYlZqTGlCa21kdkJKTDdpRTYzQ1BsL2Vvc0Y5amVac056Tk01a0NWcGpJZDE1cUNsWWtpVEdxVExlWnFHOFFKdS9KVXVHUlF4YldINkJVdldSWHFvRHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgwMzI1NzEyCWZpbGU6U2hhZG93LldyaXRpbmdfMi4wLjBfYWFyY2g2NC5hcHAudGFyLmd6CkNhSUdvRjA5blBIYm16UjNubGsxYlFKdU1Nd1VyWVJ6S00xdGlMU1NYSlVrdGFFd2pkUXgxdXlYcGcweFdWSHo2aUxWKy9uZWRlcXl3c2F0WlN5NUFRPT0K"
+      "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/writing-v1.0.0/Shadow.Writing_1.0.0_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK1Flc0MrcHo0dDA2NXFDTm9ucXliZ042Q1FnamdqS3ptdFE4NzVxZUgvclhONlNHL1pURFlZOEwrM2oydlkwd09QRm1KakxNR3RVTFpkMFJGWEY1eWU2UThnZDkvY2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MDkwMDg2CWZpbGU6U2hhZG93LldyaXRpbmdfMS4wLjBfYWFyY2g2NC5hcHAudGFyLmd6Ck1kdlZwakwwYXpRYzJrWjdCODJ2d3JnM1BHWXlEZHNZM0ZZem5WeTRUemwveGNrc1hhVWhwWEZONTZSQXpxczNlNE96cERiclIybW9MZSt5Z0YxVUFBPT0K"
     }
   }
 }

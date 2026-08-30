@@ -82,7 +82,7 @@ async function atomicMetadataCommit(files, message) {
   await github('/git/refs/heads/main', { method: 'PATCH', body: JSON.stringify({ sha: nextCommit.sha, force: false }) });
 }
 
-export async function publish(descriptorPath) {
+export async function publish(descriptorPath, { updateChannel = true } = {}) {
   assert(process.env.GITHUB_TOKEN, 'GITHUB_TOKEN is required');
   const descriptor = validateDescriptor(readJson(descriptorPath));
   const artifactRoot = dirname(resolve(descriptorPath));
@@ -103,6 +103,10 @@ export async function publish(descriptorPath) {
     uploaded.push(asset);
   }
   await github(`/releases/${draft.id}`, { method: 'PATCH', body: JSON.stringify({ draft: false }) });
+  if (!updateChannel) {
+    console.log(`[releases] migrated and verified historical ${tag} (${uploaded.length} assets)`);
+    return;
+  }
 
   const base = `https://github.com/${owner}/${repo}/releases/download/${tag}`;
   const updater = artifacts.find((artifact) => artifact.kind === 'updater');
@@ -139,5 +143,5 @@ export async function publish(descriptorPath) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const descriptorPath = process.argv[2];
   if (!descriptorPath) throw new Error('Usage: npm run publish -- release-descriptor.json');
-  await publish(resolve(descriptorPath));
+  await publish(resolve(descriptorPath), { updateChannel: !process.argv.includes('--historical') });
 }

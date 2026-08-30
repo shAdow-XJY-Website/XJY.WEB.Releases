@@ -156,7 +156,32 @@
       "capabilities": [
         "desktop"
       ],
-      "release": null
+      "release": {
+        "version": "1.0.0",
+        "publishedAt": "2026-08-30T11:34:24.009Z",
+        "downloads": [
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "dmg",
+            "fileName": "Shadow.Comic.Studio_1.0.0_aarch64.dmg",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/comic-studio-v1.0.0/Shadow.Comic.Studio_1.0.0_aarch64.dmg",
+            "mime": "application/x-apple-diskimage",
+            "size": 9690885,
+            "sha256": "6f720ed43f9905b77e20f972061d84167c535d6bb5b8816835d84e1f89e88705"
+          },
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "updater",
+            "fileName": "Shadow.Comic.Studio_1.0.0_aarch64.app.tar.gz",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/comic-studio-v1.0.0/Shadow.Comic.Studio_1.0.0_aarch64.app.tar.gz",
+            "mime": "application/gzip",
+            "size": 8441405,
+            "sha256": "bbdfe4dd9b9539328793ce34633db164ea42d56fe57aaa04d1bb034261a2b7f3"
+          }
+        ]
+      }
     }
   ]
 }

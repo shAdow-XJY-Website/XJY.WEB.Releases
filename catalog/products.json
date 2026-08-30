@@ -1,13 +1,40 @@
 {
   "schemaVersion": 1,
   "products": [
-    { "id": "reading", "name": "Shadow Reading", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/reading/", "release": null },
-    { "id": "notes", "name": "Shadow Notes", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/notes/", "release": null },
-    { "id": "games", "name": "Shadow Games", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/games/", "release": null },
+    {
+      "id": "reading",
+      "name": "Shadow Reading",
+      "capabilities": [
+        "web"
+      ],
+      "webUrl": "https://shadowplusing.us/reading/",
+      "release": null
+    },
+    {
+      "id": "notes",
+      "name": "Shadow Notes",
+      "capabilities": [
+        "web"
+      ],
+      "webUrl": "https://shadowplusing.us/notes/",
+      "release": null
+    },
+    {
+      "id": "games",
+      "name": "Shadow Games",
+      "capabilities": [
+        "web"
+      ],
+      "webUrl": "https://shadowplusing.us/games/",
+      "release": null
+    },
     {
       "id": "toolkit",
       "name": "Shadow Toolkit",
-      "capabilities": ["web", "desktop"],
+      "capabilities": [
+        "web",
+        "desktop"
+      ],
       "webUrl": "https://shadowplusing.us/toolkit/",
       "release": {
         "version": "1.0.0",
@@ -36,16 +63,66 @@
         ]
       }
     },
-    { "id": "comic", "name": "Shadow Comic", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/comic/", "release": null },
-    { "id": "music", "name": "Shadow Music", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/music/", "release": null },
-    { "id": "video", "name": "Shadow Video", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/video/", "release": null },
-    { "id": "shop", "name": "Shadow Shop", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/shop/", "release": null },
-    { "id": "wiki", "name": "Shadow Wiki", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/wiki/", "release": null },
-    { "id": "favorite", "name": "Shadow Favorite", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/favorite/", "release": null },
+    {
+      "id": "comic",
+      "name": "Shadow Comic",
+      "capabilities": [
+        "web"
+      ],
+      "webUrl": "https://shadowplusing.us/comic/",
+      "release": null
+    },
+    {
+      "id": "music",
+      "name": "Shadow Music",
+      "capabilities": [
+        "web"
+      ],
+      "webUrl": "https://shadowplusing.us/music/",
+      "release": null
+    },
+    {
+      "id": "video",
+      "name": "Shadow Video",
+      "capabilities": [
+        "web"
+      ],
+      "webUrl": "https://shadowplusing.us/video/",
+      "release": null
+    },
+    {
+      "id": "shop",
+      "name": "Shadow Shop",
+      "capabilities": [
+        "web"
+      ],
+      "webUrl": "https://shadowplusing.us/shop/",
+      "release": null
+    },
+    {
+      "id": "wiki",
+      "name": "Shadow Wiki",
+      "capabilities": [
+        "web"
+      ],
+      "webUrl": "https://shadowplusing.us/wiki/",
+      "release": null
+    },
+    {
+      "id": "favorite",
+      "name": "Shadow Favorite",
+      "capabilities": [
+        "web"
+      ],
+      "webUrl": "https://shadowplusing.us/favorite/",
+      "release": null
+    },
     {
       "id": "writing",
       "name": "Shadow Writing",
-      "capabilities": ["desktop"],
+      "capabilities": [
+        "desktop"
+      ],
       "release": {
         "version": "2.0.0",
         "publishedAt": "2026-06-01T14:58:11Z",
@@ -76,7 +153,9 @@
     {
       "id": "comic-studio",
       "name": "Shadow Comic Studio",
-      "capabilities": ["desktop"],
+      "capabilities": [
+        "desktop"
+      ],
       "release": {
         "version": "0.1.0",
         "publishedAt": "2026-08-30T06:37:38.006Z",

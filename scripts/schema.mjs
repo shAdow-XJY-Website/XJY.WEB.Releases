@@ -65,6 +65,7 @@ export function validateCatalog(catalog) {
       }
     }
   }
+  for (const product of PRODUCTS) assert(ids.has(product), `Missing required product: ${product}`);
   return catalog;
 }
 

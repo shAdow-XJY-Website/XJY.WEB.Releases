@@ -1,0 +1,10 @@
+{
+  "product": "writing",
+  "version": "1.0.0",
+  "verifiedAt": "2026-08-30T00:00:00Z",
+  "downloads": [
+    { "fileName": "Shadow.Writing_1.0.0_aarch64.dmg", "size": 17610417, "sha256": "3292499efdd24a2769e4ef5afd77869d6adbd7a5c497074dbdeaf6182989c16f" },
+    { "fileName": "Shadow.Writing_1.0.0_aarch64.app.tar.gz", "size": 16101927, "sha256": "f351b36e35850bf69d00faa57e657b72f5e023f5274ff77e19f198d7e911e501" },
+    { "fileName": "Shadow.Writing_1.0.0_aarch64.app.tar.gz.sig", "size": 432, "sha256": "7493e515fc62f3803c580c3cf56c4844882c0df6c577dcb4459a03890f808e3a" }
+  ]
+}

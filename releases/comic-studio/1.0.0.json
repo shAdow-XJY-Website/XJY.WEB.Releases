@@ -1,0 +1,10 @@
+{
+  "product": "comic-studio",
+  "version": "1.0.0",
+  "verifiedAt": "2026-08-30T11:34:24.009Z",
+  "downloads": [
+    { "fileName": "Shadow.Comic.Studio_1.0.0_aarch64.dmg", "size": 9690885, "sha256": "6f720ed43f9905b77e20f972061d84167c535d6bb5b8816835d84e1f89e88705" },
+    { "fileName": "Shadow.Comic.Studio_1.0.0_aarch64.app.tar.gz", "size": 8441405, "sha256": "bbdfe4dd9b9539328793ce34633db164ea42d56fe57aaa04d1bb034261a2b7f3" },
+    { "fileName": "Shadow.Comic.Studio_1.0.0_aarch64.app.tar.gz.sig", "size": 420, "sha256": "e8b07b3e1ec70d4bb33675b90d7fa0da568f4928a69e047655e32f6b8886ee72" }
+  ]
+}

@@ -1,0 +1,12 @@
+# XJY.WEB.Releases
+
+Public release catalog for ShadowPlusing products.
+
+- Human downloads: <https://shadowplusing.us/en/products/>
+- Product catalog: [`catalog/products.json`](catalog/products.json)
+- Tauri update channels: `channels/<product>/stable.json`
+- Release tags: `<product>-v<semver>`
+
+Binary files belong in GitHub Release Assets, never in this repository.
+Run `npm test` before publishing and use a structured descriptor with
+`npm run publish -- path/to/descriptor.json`.

@@ -1,0 +1,11 @@
+{
+  "product": "writing",
+  "version": "2.0.0",
+  "sourceRepository": "shAdow-XJY-Website/XJY.WEB.ShadowWriting",
+  "sourceTag": "v2.0.0",
+  "verifiedAt": "2026-08-30T00:00:00Z",
+  "downloads": [
+    { "fileName": "Shadow.Writing_2.0.0_aarch64.dmg", "size": 13399328, "sha256": "59e09b9931bc9acec039f9da9f14611f24c51f2c61e71659b90a5709ca1a7f49" },
+    { "fileName": "Shadow.Writing_2.0.0_aarch64.app.tar.gz", "size": 13361108, "sha256": "cb185a8a0aa50fbb89fe50f5716032501cf153b4b4805df71ae98981063a0b33" }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    { "id": "reading", "name": "Shadow Reading", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/reading/", "release": null },
+    { "id": "notes", "name": "Shadow Notes", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/notes/", "release": null },
+    { "id": "games", "name": "Shadow Games", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/games/", "release": null },
+    {
+      "id": "toolkit",
+      "name": "Shadow Toolkit",
+      "capabilities": ["web", "desktop"],
+      "webUrl": "https://shadowplusing.us/toolkit/",
+      "release": {
+        "version": "1.0.0",
+        "publishedAt": "2026-05-06T13:17:54Z",
+        "downloads": [
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "dmg",
+            "fileName": "Shadow.Toolkit_1.0.0_aarch64.dmg",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/toolkit-v1.0.0/Shadow.Toolkit_1.0.0_aarch64.dmg",
+            "mime": "application/x-apple-diskimage",
+            "size": 11260961,
+            "sha256": "766ccb55b94abfab304784b2afa4a3ce138319acbe170450a9a7db1c1168cd21"
+          },
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "updater",
+            "fileName": "Shadow.Toolkit_1.0.0_aarch64.app.tar.gz",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/toolkit-v1.0.0/Shadow.Toolkit_1.0.0_aarch64.app.tar.gz",
+            "mime": "application/gzip",
+            "size": 11180130,
+            "sha256": "b954bfbd044b4f7cde4511350ef5159bead3bd5f14e51058aa68f088eba62a87"
+          }
+        ]
+      }
+    },
+    { "id": "comic", "name": "Shadow Comic", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/comic/", "release": null },
+    { "id": "music", "name": "Shadow Music", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/music/", "release": null },
+    { "id": "video", "name": "Shadow Video", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/video/", "release": null },
+    { "id": "shop", "name": "Shadow Shop", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/shop/", "release": null },
+    { "id": "wiki", "name": "Shadow Wiki", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/wiki/", "release": null },
+    { "id": "favorite", "name": "Shadow Favorite", "capabilities": ["web"], "webUrl": "https://shadowplusing.us/favorite/", "release": null },
+    {
+      "id": "writing",
+      "name": "Shadow Writing",
+      "capabilities": ["desktop"],
+      "release": {
+        "version": "2.0.0",
+        "publishedAt": "2026-06-01T14:58:11Z",
+        "downloads": [
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "dmg",
+            "fileName": "Shadow.Writing_2.0.0_aarch64.dmg",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/writing-v2.0.0/Shadow.Writing_2.0.0_aarch64.dmg",
+            "mime": "application/x-apple-diskimage",
+            "size": 13399328,
+            "sha256": "59e09b9931bc9acec039f9da9f14611f24c51f2c61e71659b90a5709ca1a7f49"
+          },
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "updater",
+            "fileName": "Shadow.Writing_2.0.0_aarch64.app.tar.gz",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/writing-v2.0.0/Shadow.Writing_2.0.0_aarch64.app.tar.gz",
+            "mime": "application/gzip",
+            "size": 13361108,
+            "sha256": "cb185a8a0aa50fbb89fe50f5716032501cf153b4b4805df71ae98981063a0b33"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comic-studio",
+      "name": "Shadow Comic Studio",
+      "capabilities": ["desktop"],
+      "release": {
+        "version": "0.1.0",
+        "publishedAt": "2026-08-30T06:37:38.006Z",
+        "downloads": [
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "dmg",
+            "fileName": "Shadow.Comic.Studio_0.1.0_aarch64.dmg",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/comic-studio-v0.1.0/Shadow.Comic.Studio_0.1.0_aarch64.dmg",
+            "mime": "application/x-apple-diskimage",
+            "size": 6826906,
+            "sha256": "be5e992c0ef28ecfdb608d7996a3dcb665aeb42251dcd823d578454f11aed819"
+          },
+          {
+            "platform": "macos",
+            "arch": "aarch64",
+            "kind": "updater",
+            "fileName": "Shadow.Comic.Studio_0.1.0_aarch64.app.tar.gz",
+            "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/comic-studio-v0.1.0/Shadow.Comic.Studio_0.1.0_aarch64.app.tar.gz",
+            "mime": "application/gzip",
+            "size": 7028803,
+            "sha256": "b7bc0a35d2e93b437fe053d6c8a590bb0843e93127a343e722ec924ba2b1595e"
+          }
+        ]
+      }
+    }
+  ]
+}

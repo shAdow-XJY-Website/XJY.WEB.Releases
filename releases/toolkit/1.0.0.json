@@ -1,0 +1,11 @@
+{
+  "product": "toolkit",
+  "version": "1.0.0",
+  "sourceRepository": "shAdow-XJY-Website/XJY.WEB.ShadowToolkit",
+  "sourceTag": "1.0.0",
+  "verifiedAt": "2026-08-30T00:00:00Z",
+  "downloads": [
+    { "fileName": "Shadow.Toolkit_1.0.0_aarch64.dmg", "size": 11260961, "sha256": "766ccb55b94abfab304784b2afa4a3ce138319acbe170450a9a7db1c1168cd21" },
+    { "fileName": "Shadow.Toolkit_1.0.0_aarch64.app.tar.gz", "size": 11180130, "sha256": "b954bfbd044b4f7cde4511350ef5159bead3bd5f14e51058aa68f088eba62a87" }
+  ]
+}

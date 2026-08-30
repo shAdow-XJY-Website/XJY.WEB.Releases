@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "Shadow Comic Studio 0.1.0",
+  "pub_date": "2026-08-30T06:37:38.006Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/comic-studio-v0.1.0/Shadow.Comic.Studio_0.1.0_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSenNORWhGdDBiQzFzTjFpS2hKb3pJblpGSWZYODVvczdvWGpNcFFrY3ZOWm5ROTFGdWEzV2RQRlRpbWZlb3o2YmdRcDloUUcyYWxlVWpVa1BMZDdLdWhOREtOUzJyL0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MDcxODU2CWZpbGU6U2hhZG93IENvbWljIFN0dWRpby5hcHAudGFyLmd6ClBYNnM4V1NqV2NrV3RGNWxiS0F5N1dxZ1czcDFYRGxucC80eFg5YVN5WjFCV3ZOK3dvVExFdXhJNnByQkdRR2h3bkRpTkhNZGN0cXJUMnpuQ2pRZEFRPT0K"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "notes": "Shadow Toolkit 1.0.0",
+  "pub_date": "2026-05-05T10:00:00Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/shAdow-XJY-Website/XJY.WEB.Releases/releases/download/toolkit-v1.0.0/Shadow.Toolkit_1.0.0_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeWNrQkFQRTlsYlFqYUs1Z2RTRERqbVNMZHdaQTg4aVhxL0NjOU0rSmk2ZEJZZnB2QndTT3V6RVFGY0VkQm9VRExxSVplUkwyR1crYzFPdnR5eitJQ0tOSVVHN2FHa2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc4MDczMjU4CWZpbGU6U2hhZG93LlRvb2xraXRfMS4wLjBfYWFyY2g2NC5hcHAudGFyLmd6ClJ2YTdXZFV2YzhYdFJBOUI4bGZOVzlyRjg3bXdLekZWRUIrWGkzTUJqbCtTR2pkT01GZGtvMUwzcVBndlRyK1VOSE9HUmtaSG5jMkFCNERqLzdrL0J3PT0K"
+    }
+  }
+}

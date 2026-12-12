@@ -2,7 +2,7 @@
 
 Public release catalog for ShadowPlusing products.
 
-- Human downloads: <https://shadowplusing.us/en/products/>
+- Download URLs are recorded per product in the catalog and point to GitHub Release Assets.
 - Product catalog: [`catalog/products.json`](catalog/products.json)
 - Tauri update channels: `channels/<product>/stable.json`
 - Release tags: `<product>-v<semver>`
